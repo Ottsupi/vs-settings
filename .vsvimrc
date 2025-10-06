@@ -1,11 +1,13 @@
-" Set the leader key to Space
 let mapleader="\<Space>"
 
-" Map <Leader>w to :w (save)
 nnoremap <Leader>w :w<CR>
-
-" Map <Leader>q to :q (quit)
 nnoremap <Leader>q :q<CR>
 
 " Map gh to display tooltip
 :nmap gh :vsc Edit.QuickInfo<Enter>
+
+" Indent
+nnoremap > >>
+nnoremap < <<
+vnoremap > >gv
+vnoremap < <gv
